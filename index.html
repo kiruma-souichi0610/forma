@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FORMA — Мебель на заказ в Бийске</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header id="top">
+    <a class="brand" href="#top">FORMA</a>
+    <nav id="nav" aria-label="Основное меню">
+      <a href="#services">Услуги</a>
+      <a href="#portfolio">Портфолио</a>
+      <a href="#about">О мастерской</a>
+    </nav>
+    <a class="contact" href="#contacts">Контакты <span>↗</span></a>
+    <button class="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"></button>
+  </header>
+  <main>
+    <section class="hero" aria-label="Мебельная мастерская">
+      <div class="slides">
+        <picture>
+          <source type="image/webp"
+            srcset="images/living-480.webp 480w, images/living-960.webp 960w, images/living-1440.webp 1440w, images/living-1920.webp 1920w"
+            sizes="max(100vw, 134svh)">
+          <img class="active" src="1600210492486-724fe5c67fb0.jpg" alt="Гостиная с деревянным столиком и диваном у окна" fetchpriority="high">
+        </picture>
+        <picture>
+          <source type="image/webp"
+            srcset="images/dining-480.webp 480w, images/dining-960.webp 960w, images/dining-1440.webp 1440w, images/dining-1920.webp 1920w"
+            sizes="max(100vw, 150svh)">
+          <img fetchpriority="low" src="1600607687920-4e2a09cf159d.jpg" alt="Обеденная зона с тёмным столом">
+        </picture>
+        <picture>
+          <source type="image/webp"
+            srcset="images/corner-480.webp 480w, images/corner-960.webp 960w, images/corner-1440.webp 1440w, images/corner-1920.webp 1920w"
+            sizes="max(100vw, 134svh)">
+          <img fetchpriority="low" src="1600210492493-0946911123ea.jpg" alt="Угловой диван в гостиной с панорамными окнами">
+        </picture>
+      </div>
+      <div class="intro">
+        <div class="label">Мебельная мастерская</div>
+        <h1>Мебель на заказ<br><em>в Бийске</em></h1>
+        <p>Проектируем и создаём мебель под размеры вашего дома и привычки вашей семьи.</p>
+        <a class="cta" href="#portfolio">Посмотреть работы <span>→</span></a>
+      </div>
+      <div class="controls">
+        <div class="counter" aria-hidden="true"><b>01</b><i></i>03</div>
+        <div class="slide-status" role="status" aria-live="polite" aria-atomic="true"></div>
+        <button aria-label="Предыдущий интерьер">←</button>
+        <button aria-label="Следующий интерьер">→</button>
+      </div>
+    </section>
+    <section id="services">
+      <div class="label">Услуги</div>
+      <h2>Что мы создаём</h2>
+      <div class="grid">
+        <article><small>01</small><h3>Кухни</h3><p>Планируем рабочую поверхность, размещение техники и хранение посуды с учётом того, как вы готовите.</p></article>
+        <article><small>02</small><h3>Шкафы</h3><p>Встраиваем шкафы в ниши и подбираем высоту полок, штанг и ящиков под ваш гардероб.</p></article>
+        <article><small>03</small><h3>Мебель для гостиных</h3><p>Объединяем стеллажи, тумбы и открытые полки в композицию для книг, техники и любимых вещей.</p></article>
+      </div>
+    </section>
+    <section id="portfolio">
+      <div class="label">Портфолио</div>
+      <h2>Примеры проектов</h2>
+      <div class="grid">
+        <figure>
+        <picture>
+          <source type="image/webp"
+            srcset="images/kitchen-480.webp 480w, images/kitchen-960.webp 960w, images/kitchen-1440.webp 1440w"
+            sizes="(max-width: 800px) 104vw, 52vw">
+          <img loading="lazy" src="1556912172-45b7abe8b7e1.jpg" alt="Белая кухня с деревянным основанием острова и барными табуретами">
+        </picture>
+        <figcaption>Кухня «Утро»</figcaption>
+      </figure>
+        <figure>
+        <picture>
+          <source type="image/webp"
+            srcset="images/wardrobe-480.webp 480w, images/wardrobe-960.webp 960w, images/wardrobe-1440.webp 1440w"
+            sizes="(max-width: 800px) 86vw, 28vw">
+          <img class="wardrobe" loading="lazy" src="1558997519-83ea9252edf8.jpg" alt="Двухдверный деревянный шкаф с нижними ящиками">
+        </picture>
+        <figcaption>Шкаф «Контур»</figcaption>
+      </figure>
+        <figure>
+        <picture>
+          <source type="image/webp"
+            srcset="images/corner-480.webp 480w, images/corner-960.webp 960w, images/corner-1440.webp 1440w, images/corner-1920.webp 1920w"
+            sizes="(max-width: 800px) 92vw, 46vw">
+          <img loading="lazy" src="1600210492493-0946911123ea.jpg" alt="Светлая гостиная с низким журнальным столиком">
+        </picture>
+        <figcaption>Гостиная «Воздух»</figcaption>
+      </figure>
+      </div>
+    </section>
+    <section id="about">
+      <picture>
+        <source type="image/webp"
+          srcset="images/dining-480.webp 480w, images/dining-960.webp 960w, images/dining-1440.webp 1440w, images/dining-1920.webp 1920w"
+          sizes="(max-width: 800px) 129vw, 60vw">
+        <img loading="lazy" src="1600607687920-4e2a09cf159d.jpg" alt="Интерьер с деревянными рейками и обеденным столом">
+      </picture>
+      <div><div class="label">О мастерской</div>
+        <h2>FORMA</h2>
+        <p>FORMA — вымышленная мебельная мастерская из Бийска. В основе каждого примера — повседневная жизнь дома.</p>
+        <p>Проект начинается с простых вопросов. Где семья собирается за завтраком? Какие вещи нужны под рукой? Ответы определяют планировку, размеры мебели и даже то, в какую сторону откроется дверца.</p>
+      </div>
+    </section>
+  </main>
+  <footer id="contacts">
+    <div class="label">Контакты</div>
+    <h2>Бийск, Алтайский край</h2>
+    <p>Это учебный сайт. Фотографии иллюстрируют примеры проектов. Мастерская не принимает заказы, контактных данных нет.</p>
+    <a href="#top">Наверх ↑</a>
+  </footer>
+</body>
+</html>
