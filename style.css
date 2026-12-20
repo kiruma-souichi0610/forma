@@ -71,6 +71,7 @@ figure img { aspect-ratio: 4/5; transition: transform .6s; }
 figure:hover img { transform: scale(1.035); }
 figcaption { margin-top: 24px; }
 #about { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 7vw; }
+#about > picture { display: block; min-width: 0; }
 #about img { aspect-ratio: 1; }
 p + p { margin-top: 18px; }
 footer { background: #12110f; }
